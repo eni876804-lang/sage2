@@ -3,56 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sage Beauty - Toko Makeup</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Toko Lucu Biru</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --sage: #a8cba4;
-    --sage-muda: #dbe6d4;
-    --sage-tua: #6f7d6a;
-    --orange: #ff8a65;
+    --biru: #a5d8ff;
+    --biru-muda: #d0efff;
+    --pink: #ffc8dd;
+    --orange: #ffafcc;
   }
-  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
-  body{background:#f4f7f3; padding-bottom:70px;}
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Nunito', sans-serif;}
+  body{background:#f0f9ff;}
+  .page{display:none;}
+  .page.active{display:block; animation:fade .3s ease;}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)}}
 
-  /* HEADER ATAS */
-  header{
-    background:var(--sage); position:sticky; top:0; z-index:99; padding:10px 12px;
-  }
-  .top-bar{display:flex; align-items:center; gap:8px;}
-  .search{
-    flex:1; display:flex; align-items:center; background:#fff; border-radius:20px; padding:8px 12px;
-  }
-  .search input{border:none; outline:none; flex:1; font-size:14px;}
-  .icon{position:relative; color:#fff; font-size:22px; cursor:pointer;}
-  .badge{position:absolute; top:-5px; right:-8px; background:var(--orange); color:#fff; font-size:10px; padding:2px 5px; border-radius:50%;}
+  /* 1. LOGIN */
+  .login-wrap{min-height:100vh; display:flex; justify-content:center; align-items:center; background:linear-gradient(135deg,var(--biru),var(--biru-muda));}
+  .login-box{background:#fff; padding:30px; border-radius:25px; width:90%; max-width:350px; text-align:center; box-shadow:0 10px 30px rgba(0,0,0,0.1);}
+  .login-box h1{color:#4a90e2; font-size:28px; margin-bottom:5px;}
+  .login-box p{color:#777; margin-bottom:20px;}
+  .login-box input{width:100%; padding:12px; margin:8px 0; border:2px solid var(--biru); border-radius:12px; outline:none;}
+  .btn{width:100%; padding:12px; border:none; border-radius:12px; background:linear-gradient(135deg,var(--biru),var(--pink)); color:#fff; font-weight:800; cursor:pointer; font-size:16px;}
 
-  /* VOUCHER BAR */
-  .voucher{display:flex; gap:10px; background:#fff; margin:10px; padding:10px; border-radius:12px; overflow-x:auto;}
-  .voucher-item{min-width:120px; text-align:center; font-size:12px;}
-  .voucher-item b{color:var(--sage-tua);}
-
-  /* KATEGORI */
-  .kategori{display:flex; gap:15px; background:#fff; margin:10px; padding:15px; border-radius:12px; overflow-x:auto;}
-  .kat{text-align:center; min-width:70px; font-size:12px;}
-  .kat img{width:45px; height:45px; background:var(--sage-muda); border-radius:12px; padding:8px; margin-bottom:4px;}
-
-  /* BANNER */
-  .banner{margin:10px; border-radius:12px; overflow:hidden;}
-  .banner img{width:100%; border-radius:12px;}
-
-  /* PRODUK */
-  .judul{padding:0 15px; margin-top:15px; font-weight:600; color:var(--sage-tua);}
-  .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; padding:10px 15px;}
-  .card{background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 2px 6px rgba(0,0,0,0.05);}
-  .card img{width:100%; height:150px; object-fit:cover;}
-  .card-body{padding:8px;}
-  .card-body h4{font-size:13px; height:32px; overflow:hidden;}
-  .harga{color:var(--orange); font-weight:700; font-size:14px;}
-  .diskon{font-size:11px; color:#999; text-decoration:line-through;}
-  .btn-beli{width:100%; margin-top:5px; padding:6px; background:var(--sage); border:none; color:#fff; border-radius:6px; font-size:12px; cursor:pointer;}
-
-  /* TAB BAWAH */
-  .bottom-nav{
-    position:fixed; bottom:0; left:0; width:100%; background:#fff; display:flex; justify-content:space-around;
-    padding:8px 0; box-shadow:0 -2px 8px rgba(0,0,0,
+  /* 2. PILIH MENU */
+  .menu-wrap{min-height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; background:linear-gradient(135deg,var(--biru),var(--biru-muda)); gap:20px;}
+  .menu-card{background:#fff; padding:40px 30px; border-radius:25px; width:80%; max-width:300px; text-align:center; cursor:pointer; box-shadow
